@@ -1,0 +1,25 @@
+
+.hashflow-container {
+  width: 100%;
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+}
+
+.hashflow-input {
+  padding: 10px;
+  text-align: center;
+  display: 'flex';
+  gap: 20px;
+}
+
+.hashflow-input input {
+  padding: 6px;
+  font-size: 16px;
+  width: 50%;
+  max-width: 500px;
+}
+
+label{
+  padding: 6px;
+}
